@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portal educativo — Demo académica</title>
+<link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body>
+<header class="top">
+  <div class="brand"><strong>PORTAL EDUCATIVO</strong><span>PROYECTO ACADÉMICO</span></div>
+  <div class="tools"><div class="country">REPÚBLICA DOMINICANA · DEMO</div><div class="search"><input placeholder="¿Qué estás buscando?" aria-label="Buscar"><button aria-label="Buscar">⌕</button></div><div class="quick">INICIO　|　MAPA DEL SITIO　|　CONTACTO</div></div>
+</header>
+<nav aria-label="Navegación"><span>INICIO</span><span>SOBRE NOSOTROS</span><span>SERVICIOS</span><span>TRANSPARENCIA</span><span>NOTICIAS</span><span>CONTACTOS</span></nav>
+<main>
+  <div class="heading">Consulta de Registro — Demostración</div>
+  <div class="controls"><label for="code">Código:</label><input id="code" placeholder="Código de ejemplo"><button id="searchBtn">BUSCAR</button></div>
+  <div class="actions"><button class="pdf" id="pdfBtn">GENERAR PDF</button></div>
+  <h1>Certificado Nivel Secundaria</h1>
+  <p style="margin:0 6px 8px;color:#a52a35;font-size:11px;font-weight:bold">MUESTRA ACADÉMICA — NO ES UN CERTIFICADO OFICIAL</p>
+  <table>
+    <thead><tr><th>Parámetro</th><th>Valor</th></tr></thead>
+    <tbody>
+      <tr><td>Nombre Completo</td><td>YERLIN FIGUEREO GUZMAN</td></tr>
+      <tr><td>IdEstudiante</td><td>7161381</td></tr>
+      <tr><td>RNE</td><td>YFG0712130002</td></tr>
+      <tr><td>Nombre del Centro</td><td>VILLA FUNDACION</td></tr>
+      <tr><td>Código del Centro</td><td>21051911</td></tr>
+      <tr><td>Sección</td><td>JE-A</td></tr>
+      <tr><td>Código Distrito</td><td>0402</td></tr>
+      <tr><td>Nombre Distrito</td><td>DISTRITO SAN CRISTOBAL NORTE</td></tr>
+      <tr><td>Código Regional</td><td>04</td></tr>
+      <tr><td>Nombre Regional</td><td>SAN CRISTOBAL</td></tr>
+      <tr><td>Modalidad</td><td>ACADÉMICA</td></tr>
+      <tr><td>Especialidad</td><td>HUMANIDADES Y CIENCIAS SOCIALES, ORD. 22'2017</td></tr>
+      <tr><td>Año Escolar</td><td>2024 - 2025</td></tr>
+      <tr><td>Convocatoria</td><td>2</td></tr>
+      <tr><td>Fecha de Registro</td><td>12/24/2026 2:12:13 PM</td></tr>
+      <tr><td>Estado</td><td>APROBÓ EL PLAN DE ESTUDIO Y LAS PRUEBAS NACIONALES EN CONCLUSIÓN</td></tr>
+    </tbody>
+  </table>
+  <div class="watermark">DEMO · SIN VALIDEZ</div>
+</main>
+<p class="note">Interfaz ficticia para práctica de diseño web. No consulta registros ni emite certificados.</p>
+<footer><div class="footer-mark">PORTAL EDUCATIVO</div><div style="font-size:18px;font-weight:800;letter-spacing:4px;color:#ffffff;margin:4px 0 12px">DEMO · SIN VALIDEZ</div>Proyecto académico de práctica<br>Diseño de interfaz recreado con HTML y CSS<br>DEMO — SIN VALIDEZ OFICIAL</footer>
+<script>
+document.getElementById('searchBtn').addEventListener('click',()=>alert('Esta es una demostración visual. No se consultan registros reales.'));
+document.getElementById('pdfBtn').addEventListener('click',()=>alert('La generación de documentos oficiales está desactivada en esta demostración.'));
+</script>
+</body>
+</html>
